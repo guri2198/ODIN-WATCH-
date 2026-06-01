@@ -1,5 +1,7 @@
 # ⚡ ODIN WATCH
 
+<img width="1475" height="1080" alt="36809797-odin-wallpaper-marvel" src="https://github.com/user-attachments/assets/4571641e-6cd3-4cc1-b6a2-4b3bf3aa5417" />
+
 > Real-Time Infrastructure Monitoring & Incident Alerting Platform
 
 ODIN WATCH is a lightweight infrastructure observability and alerting system designed for monitoring distributed systems, IoT deployments, streaming pipelines, and compute infrastructure.
